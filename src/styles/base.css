@@ -21,9 +21,9 @@ body {
   color: var(--text);
   background: var(--bg);
   background-image:
-    radial-gradient(1100px 600px at 85% -10%, rgba(255, 0, 17, 0.08), transparent 60%),
-    radial-gradient(900px 520px at -10% 30%, rgba(0, 238, 255, 0.05), transparent 55%),
-    radial-gradient(800px 700px at 50% 115%, rgba(139, 92, 246, 0.06), transparent 60%);
+    radial-gradient(1100px 600px at 85% -10%, rgba(255, 155, 53, 0.09), transparent 60%),
+    radial-gradient(900px 520px at -10% 30%, rgba(118, 37, 9, 0.14), transparent 55%),
+    radial-gradient(800px 700px at 50% 115%, rgba(118, 37, 9, 0.1), transparent 60%);
   background-attachment: fixed;
   min-height: 100vh;
   overflow-x: hidden;
@@ -35,8 +35,8 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 0, 17, 0.35);
-  color: #fff;
+  background: rgba(255, 155, 53, 0.35);
+  color: #FFF0D8;
 }
 
 a {
@@ -75,12 +75,12 @@ textarea {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(201, 169, 154, 0.18);
   border-radius: 8px;
   border: 2px solid var(--bg);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 0, 17, 0.45);
+  background: rgba(255, 155, 53, 0.45);
 }
 
 h1,
@@ -187,7 +187,7 @@ h4 {
   font-size: 26px;
   font-weight: 800;
   letter-spacing: 0.18em;
-  background: linear-gradient(120deg, #fff 30%, var(--accent) 70%, var(--cyan));
+  background: linear-gradient(120deg, #FFF0D8 30%, var(--accent) 70%, var(--accent-soft));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -210,10 +210,10 @@ h4 {
 @keyframes bootPulse {
   0%,
   100% {
-    box-shadow: 0 0 18px rgba(255, 0, 17, 0.55);
+    box-shadow: 0 0 18px rgba(255, 155, 53, 0.45);
   }
   50% {
-    box-shadow: 0 0 34px rgba(255, 0, 17, 0.85);
+    box-shadow: 0 0 32px rgba(255, 155, 53, 0.75);
   }
 }
 

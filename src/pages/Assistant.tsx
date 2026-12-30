@@ -50,14 +50,14 @@ const KIND_ICON: Record<string, typeof ListTodo> = {
 };
 
 const CATEGORY_COLOR: Record<string, string> = {
-  Health: '#2EE6A8',
-  Fitness: '#FF0011',
-  Learning: '#00EEFF',
-  Work: '#FF0011',
-  Personal: '#8B5CF6',
-  Finance: '#FFB020',
-  Reading: '#00EEFF',
-  Other: '#8B5CF6',
+  Health: '#FFB463',
+  Fitness: '#FF9B35',
+  Learning: '#E08245',
+  Work: '#FF9B35',
+  Personal: '#D97A3A',
+  Finance: '#FFB463',
+  Reading: '#C9A99A',
+  Other: '#762509',
 };
 
 export function Assistant() {
