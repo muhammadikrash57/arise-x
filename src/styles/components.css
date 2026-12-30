@@ -13,7 +13,7 @@
   -webkit-backdrop-filter: blur(var(--blur));
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(24, 19, 19, 0.04);
   transition:
     border-color var(--transition),
     box-shadow var(--transition),
@@ -82,21 +82,22 @@
 .btn--primary {
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: #fff;
-  box-shadow: 0 4px 18px rgba(255, 155, 53, 0.35);
+  box-shadow: 0 4px 18px rgba(153, 0, 18, 0.35);
 }
 .btn--primary:hover:not(:disabled) {
-  box-shadow: 0 6px 26px rgba(255, 155, 53, 0.5);
+  box-shadow: 0 6px 26px rgba(153, 0, 18, 0.5);
   filter: brightness(1.08);
 }
 
 .btn--secondary {
-  background: linear-gradient(135deg, rgba(255, 155, 53, 0.14), rgba(255, 155, 53, 0.05));
-  border-color: rgba(255, 155, 53, 0.4);
-  color: var(--cyan);
+  background: #FFFFFF;
+  border-color: rgba(153, 0, 18, 0.35);
+  color: var(--accent);
 }
 .btn--secondary:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(255, 155, 53, 0.22), rgba(255, 155, 53, 0.08));
-  box-shadow: var(--glow-cyan);
+  background: rgba(153, 0, 18, 0.06);
+  border-color: var(--accent);
+  box-shadow: 0 3px 12px rgba(153, 0, 18, 0.12);
 }
 
 .btn--ghost {
@@ -194,8 +195,8 @@
 }
 .badge--red {
   color: var(--accent-soft);
-  border-color: rgba(255, 155, 53, 0.4);
-  background: rgba(255, 155, 53, 0.1);
+  border-color: rgba(153, 0, 18, 0.4);
+  background: rgba(153, 0, 18, 0.1);
 }
 .badge--critical {
   color: var(--accent-soft);
@@ -205,13 +206,13 @@
 }
 .badge--cyan {
   color: var(--cyan);
-  border-color: rgba(255, 155, 53, 0.35);
-  background: rgba(255, 155, 53, 0.08);
+  border-color: rgba(153, 0, 18, 0.35);
+  background: rgba(153, 0, 18, 0.08);
 }
 .badge--violet {
   color: var(--violet-soft);
-  border-color: rgba(118, 37, 9, 0.4);
-  background: rgba(118, 37, 9, 0.1);
+  border-color: rgba(112, 0, 13, 0.4);
+  background: rgba(112, 0, 13, 0.1);
 }
 .badge--green {
   color: var(--success);
@@ -220,8 +221,8 @@
 }
 .badge--amber {
   color: var(--warning);
-  border-color: rgba(255, 176, 32, 0.4);
-  background: rgba(255, 176, 32, 0.1);
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(212, 175, 55, 0.1);
 }
 
 /* ------------------------------------------------------------
@@ -244,13 +245,13 @@
 }
 .chip--hot {
   color: var(--accent-soft);
-  border-color: rgba(255, 155, 53, 0.45);
-  box-shadow: 0 0 16px rgba(255, 155, 53, 0.2);
+  border-color: rgba(153, 0, 18, 0.45);
+  box-shadow: 0 0 16px rgba(153, 0, 18, 0.2);
 }
 .chip--violet {
   color: var(--violet-soft);
-  border-color: rgba(118, 37, 9, 0.45);
-  box-shadow: 0 0 16px rgba(118, 37, 9, 0.18);
+  border-color: rgba(112, 0, 13, 0.45);
+  box-shadow: 0 0 16px rgba(112, 0, 13, 0.18);
 }
 
 /* ------------------------------------------------------------
@@ -340,7 +341,7 @@
   flex: 1;
   height: 8px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(24, 19, 19, 0.06);
   overflow: hidden;
 }
 .progress--sm .progress-track {
@@ -350,7 +351,7 @@
   height: 100%;
   border-radius: 999px;
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  box-shadow: 0 0 12px rgba(255, 155, 53, 0.5);
+  box-shadow: 0 0 12px rgba(153, 0, 18, 0.5);
   transition: width 700ms cubic-bezier(0.2, 0.8, 0.3, 1);
 }
 .progress-label {
@@ -420,7 +421,7 @@
   padding: 9px 12px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-soft);
-  background: rgba(255, 255, 255, 0.045);
+  background: rgba(24, 19, 19, 0.045);
   color: var(--text);
   transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
 }
@@ -432,9 +433,9 @@
 .textarea:focus,
 .select:focus {
   outline: none;
-  border-color: rgba(255, 155, 53, 0.5);
-  box-shadow: 0 0 0 3px rgba(255, 155, 53, 0.1);
-  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(153, 0, 18, 0.5);
+  box-shadow: 0 0 0 3px rgba(153, 0, 18, 0.1);
+  background: rgba(24, 19, 19, 0.055);
 }
 .textarea {
   resize: vertical;
@@ -477,7 +478,7 @@ input[type='number'] {
 }
 
 .form-section {
-  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border: 1px dashed rgba(232, 220, 216, 0.95);
   border-radius: var(--radius-sm);
   padding: 14px;
   display: flex;
@@ -523,7 +524,7 @@ input[type='number'] {
   width: 42px;
   height: 24px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(24, 19, 19, 0.08);
   border: 1px solid var(--border-soft);
   position: relative;
   transition: background var(--transition), border-color var(--transition);
@@ -536,7 +537,7 @@ input[type='number'] {
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: #FFF0D8;
+  background: #FFF3EB;
   transition: transform var(--transition), background var(--transition);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
@@ -572,7 +573,7 @@ input[type='number'] {
   align-items: center;
   justify-content: center;
   padding: 20px;
-  background: rgba(18, 11, 9, 0.72);
+  background: rgba(255, 249, 246, 0.72);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   animation: fadeIn 180ms ease both;
@@ -666,7 +667,7 @@ input[type='number'] {
   gap: 10px;
   padding: 12px 14px;
   border-radius: var(--radius-sm);
-  background: rgba(36, 19, 16, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-soft);
@@ -688,14 +689,14 @@ input[type='number'] {
   color: var(--danger);
 }
 .toast--info {
-  border-color: rgba(255, 155, 53, 0.35);
+  border-color: rgba(153, 0, 18, 0.35);
 }
 .toast--info .toast-icon {
   color: var(--cyan);
 }
 .toast--achievement {
-  border-color: rgba(255, 176, 32, 0.5);
-  background: linear-gradient(135deg, rgba(255, 176, 32, 0.08), rgba(36, 19, 16, 0.95));
+  border-color: rgba(212, 175, 55, 0.5);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(255, 255, 255, 0.95));
 }
 .toast--achievement .toast-icon {
   color: var(--warning);
@@ -747,11 +748,11 @@ input[type='number'] {
   gap: 12px;
   padding: 10px 12px 10px 18px;
   border-radius: 999px;
-  background: rgba(36, 19, 16, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 155, 53, 0.45);
-  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.5), 0 0 22px rgba(255, 155, 53, 0.15);
+  border: 1px solid rgba(153, 0, 18, 0.45);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.5), 0 0 22px rgba(153, 0, 18, 0.15);
   font-size: 13px;
   font-weight: 600;
   color: var(--text);
@@ -808,10 +809,10 @@ input[type='number'] {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  border: 3px solid rgba(255, 155, 53, 0.2);
+  border: 3px solid rgba(153, 0, 18, 0.2);
   border-top-color: var(--accent);
   animation: spin 0.8s linear infinite;
-  box-shadow: 0 0 18px rgba(255, 155, 53, 0.25);
+  box-shadow: 0 0 18px rgba(153, 0, 18, 0.25);
 }
 .loading-label {
   font-size: 13.5px;
@@ -876,8 +877,8 @@ input[type='number'] {
 }
 .tab--active {
   color: #fff;
-  background: linear-gradient(135deg, rgba(255, 155, 53, 0.85), rgba(255, 155, 53, 0.7));
-  box-shadow: 0 2px 14px rgba(255, 155, 53, 0.35);
+  background: linear-gradient(135deg, rgba(153, 0, 18, 0.85), rgba(153, 0, 18, 0.7));
+  box-shadow: 0 2px 14px rgba(153, 0, 18, 0.35);
 }
 
 .segmented {
@@ -898,8 +899,8 @@ input[type='number'] {
 }
 .segment--active {
   color: var(--cyan);
-  background: rgba(255, 155, 53, 0.12);
-  box-shadow: inset 0 0 0 1px rgba(255, 155, 53, 0.3);
+  background: rgba(153, 0, 18, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(153, 0, 18, 0.3);
 }
 
 /* ------------------------------------------------------------
@@ -1154,8 +1155,8 @@ input[type='number'] {
 }
 .habit-status--open {
   color: var(--accent-soft);
-  border-color: rgba(255, 155, 53, 0.45);
-  background: rgba(255, 155, 53, 0.1);
+  border-color: rgba(153, 0, 18, 0.45);
+  background: rgba(153, 0, 18, 0.1);
 }
 .habit-status--off {
   color: var(--text-faint);
@@ -1164,8 +1165,8 @@ input[type='number'] {
 }
 .habit-status--paused {
   color: var(--warning);
-  border-color: rgba(255, 176, 32, 0.4);
-  background: rgba(255, 176, 32, 0.08);
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(212, 175, 55, 0.08);
 }
 
 .habit-progress-row {
@@ -1257,7 +1258,7 @@ input[type='number'] {
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border: 1.5px solid rgba(24, 19, 19, 0.16);
   background: transparent;
   transition: all var(--transition);
 }
@@ -1433,8 +1434,8 @@ input[type='number'] {
   transform: translateY(-1px);
 }
 .achievement-card--unlocked {
-  border-color: rgba(255, 176, 32, 0.45);
-  box-shadow: var(--shadow-card), 0 0 22px rgba(255, 176, 32, 0.12);
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: var(--shadow-card), 0 0 22px rgba(212, 175, 55, 0.12);
 }
 
 .achievement-icon {
@@ -1453,10 +1454,10 @@ input[type='number'] {
 }
 .achievement-icon--unlocked {
   color: var(--warning);
-  border-color: rgba(255, 176, 32, 0.5);
-  background: rgba(255, 176, 32, 0.1);
+  border-color: rgba(212, 175, 55, 0.5);
+  background: rgba(212, 175, 55, 0.1);
   filter: none;
-  box-shadow: 0 0 18px rgba(255, 176, 32, 0.25);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.25);
 }
 
 .achievement-info {
@@ -1514,19 +1515,19 @@ input[type='number'] {
 }
 .calendar-cell:hover {
   border-color: var(--border-soft);
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(24, 19, 19, 0.06);
 }
 .calendar-cell--empty {
   background: transparent;
 }
 .calendar-cell--today {
-  border-color: rgba(255, 155, 53, 0.5);
-  box-shadow: inset 0 0 0 1px rgba(255, 155, 53, 0.25);
+  border-color: rgba(153, 0, 18, 0.5);
+  box-shadow: inset 0 0 0 1px rgba(153, 0, 18, 0.25);
 }
 .calendar-cell--selected {
   border-color: var(--accent);
-  background: rgba(255, 155, 53, 0.08);
-  box-shadow: 0 0 16px rgba(255, 155, 53, 0.2);
+  background: rgba(153, 0, 18, 0.08);
+  box-shadow: 0 0 16px rgba(153, 0, 18, 0.2);
 }
 .calendar-cell--complete {
   border-color: rgba(46, 230, 168, 0.35);
@@ -1605,7 +1606,7 @@ input[type='number'] {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 10px rgba(255, 155, 53, 0.6);
+  box-shadow: 0 0 10px rgba(153, 0, 18, 0.6);
 }
 
 .bell-dropdown {
@@ -1652,7 +1653,7 @@ input[type='number'] {
   gap: 10px;
   padding: 11px 16px;
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(24, 19, 19, 0.04);
   transition: background var(--transition);
 }
 .bell-item:hover {
@@ -1671,7 +1672,7 @@ input[type='number'] {
 }
 .bell-item-icon--achievement {
   color: var(--warning);
-  background: rgba(255, 176, 32, 0.12);
+  background: rgba(212, 175, 55, 0.12);
 }
 .bell-item-icon--reminder {
   color: var(--danger);
@@ -1683,7 +1684,7 @@ input[type='number'] {
 }
 .bell-item-icon--info {
   color: var(--cyan);
-  background: rgba(255, 155, 53, 0.1);
+  background: rgba(153, 0, 18, 0.1);
 }
 .bell-item-content {
   display: flex;
@@ -1706,7 +1707,7 @@ input[type='number'] {
   background: var(--cyan);
   flex-shrink: 0;
   margin-top: 6px;
-  box-shadow: 0 0 8px rgba(255, 155, 53, 0.7);
+  box-shadow: 0 0 8px rgba(153, 0, 18, 0.7);
 }
 .bell-head-actions {
   display: flex;
@@ -1734,7 +1735,7 @@ input[type='number'] {
 }
 .bell-view-all:hover {
   background: var(--surface-2);
-  color: #FFD199;
+  color: #D4AF37;
 }
 
 /* ------------------------------------------------------------
@@ -1764,16 +1765,16 @@ input[type='number'] {
   transition: background var(--transition);
 }
 .notif-item + .notif-item {
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(24, 19, 19, 0.04);
 }
 .notif-item:hover {
   background: var(--surface-2);
 }
 .notif-item--unread {
-  background: rgba(255, 155, 53, 0.05);
+  background: rgba(153, 0, 18, 0.05);
 }
 .notif-item--unread:hover {
-  background: rgba(255, 155, 53, 0.08);
+  background: rgba(153, 0, 18, 0.08);
 }
 .notif-item-icon {
   display: flex;
@@ -1789,7 +1790,7 @@ input[type='number'] {
 }
 .notif-item-icon--achievement {
   color: var(--warning);
-  background: rgba(255, 176, 32, 0.12);
+  background: rgba(212, 175, 55, 0.12);
 }
 .notif-item-icon--reminder {
   color: var(--danger);
@@ -1801,7 +1802,7 @@ input[type='number'] {
 }
 .notif-item-icon--info {
   color: var(--cyan);
-  background: rgba(255, 155, 53, 0.1);
+  background: rgba(153, 0, 18, 0.1);
 }
 .notif-item-main {
   flex: 1;
@@ -1847,8 +1848,8 @@ input[type='number'] {
   transition: border-color var(--transition), color var(--transition);
 }
 .notif-item-link:hover {
-  border-color: rgba(255, 155, 53, 0.4);
-  color: #FFD199;
+  border-color: rgba(153, 0, 18, 0.4);
+  color: #D4AF37;
 }
 .notif-item-actions {
   display: flex;
@@ -1896,7 +1897,7 @@ input[type='number'] {
 }
 .quickadd-option:hover {
   border-color: var(--border-strong);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 19, 19, 0.055);
   transform: translateY(-2px);
 }
 .quickadd-icon {
@@ -1910,18 +1911,18 @@ input[type='number'] {
 }
 .quickadd-icon--red {
   color: var(--accent-soft);
-  border-color: rgba(255, 155, 53, 0.4);
-  background: rgba(255, 155, 53, 0.08);
+  border-color: rgba(153, 0, 18, 0.4);
+  background: rgba(153, 0, 18, 0.08);
 }
 .quickadd-icon--cyan {
   color: var(--cyan);
-  border-color: rgba(255, 155, 53, 0.4);
-  background: rgba(255, 155, 53, 0.07);
+  border-color: rgba(153, 0, 18, 0.4);
+  background: rgba(153, 0, 18, 0.07);
 }
 .quickadd-icon--violet {
   color: var(--violet-soft);
-  border-color: rgba(118, 37, 9, 0.4);
-  background: rgba(118, 37, 9, 0.08);
+  border-color: rgba(112, 0, 13, 0.4);
+  background: rgba(112, 0, 13, 0.08);
 }
 .quickadd-label {
   font-weight: 700;
@@ -1952,10 +1953,10 @@ input[type='number'] {
 }
 .more-item:hover {
   border-color: var(--border-strong);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 19, 19, 0.055);
 }
 .more-item--active {
-  border-color: rgba(255, 155, 53, 0.5);
+  border-color: rgba(153, 0, 18, 0.5);
   color: var(--accent-soft);
 }
 .more-footer {
@@ -1990,9 +1991,9 @@ input[type='number'] {
 }
 .icon-option--active {
   color: var(--accent-soft);
-  border-color: rgba(255, 155, 53, 0.55);
-  background: rgba(255, 155, 53, 0.1);
-  box-shadow: 0 0 12px rgba(255, 155, 53, 0.25);
+  border-color: rgba(153, 0, 18, 0.55);
+  background: rgba(153, 0, 18, 0.1);
+  box-shadow: 0 0 12px rgba(153, 0, 18, 0.25);
 }
 
 .color-option {
@@ -2029,10 +2030,10 @@ input[type='number'] {
   color: var(--text);
 }
 .recurrence-option--active {
-  background: linear-gradient(135deg, rgba(255, 155, 53, 0.85), rgba(255, 155, 53, 0.7));
+  background: linear-gradient(135deg, rgba(153, 0, 18, 0.85), rgba(153, 0, 18, 0.7));
   border-color: transparent;
   color: #fff;
-  box-shadow: 0 2px 12px rgba(255, 155, 53, 0.35);
+  box-shadow: 0 2px 12px rgba(153, 0, 18, 0.35);
 }
 
 .weekday-picker {
@@ -2055,10 +2056,10 @@ input[type='number'] {
   border-color: var(--border-strong);
 }
 .weekday-chip--active {
-  background: rgba(255, 155, 53, 0.14);
-  border-color: rgba(255, 155, 53, 0.5);
+  background: rgba(153, 0, 18, 0.14);
+  border-color: rgba(153, 0, 18, 0.5);
   color: var(--cyan);
-  box-shadow: 0 0 10px rgba(255, 155, 53, 0.2);
+  box-shadow: 0 0 10px rgba(153, 0, 18, 0.2);
 }
 
 .milestone-input-row {
@@ -2077,7 +2078,7 @@ input[type='number'] {
   transition: color var(--transition);
 }
 .link-btn:hover {
-  color: #FFD199;
+  color: #D4AF37;
   text-decoration: underline;
 }
 
@@ -2118,12 +2119,12 @@ input[type='number'] {
   padding: 0 12px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-soft);
-  background: rgba(255, 255, 255, 0.045);
+  background: rgba(24, 19, 19, 0.045);
   color: var(--text-faint);
   transition: border-color var(--transition);
 }
 .search-box:focus-within {
-  border-color: rgba(255, 155, 53, 0.5);
+  border-color: rgba(153, 0, 18, 0.5);
 }
 .search-box .input {
   border: none;
@@ -2154,8 +2155,8 @@ input[type='number'] {
   gap: 6px;
   padding: 7px 12px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 176, 32, 0.4);
-  background: rgba(255, 176, 32, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  background: rgba(212, 175, 55, 0.08);
   color: var(--warning);
   font-size: 12.5px;
   font-weight: 600;
@@ -2170,8 +2171,8 @@ input[type='number'] {
   background: rgba(46, 230, 168, 0.07);
 }
 .calendar-cell--partial {
-  border-color: rgba(255, 155, 53, 0.35);
-  background: rgba(255, 155, 53, 0.06);
+  border-color: rgba(153, 0, 18, 0.35);
+  background: rgba(153, 0, 18, 0.06);
 }
 .calendar-cell--missed {
   border-color: rgba(211, 47, 47, 0.45);
@@ -2191,13 +2192,13 @@ input[type='number'] {
   background: rgba(46, 230, 168, 0.7);
 }
 .legend-swatch--partial {
-  background: rgba(255, 155, 53, 0.7);
+  background: rgba(153, 0, 18, 0.7);
 }
 .legend-swatch--missed {
   background: rgba(211, 47, 47, 0.75);
 }
 .legend-swatch--none {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(24, 19, 19, 0.08);
 }
 
 /* ------------------------------------------------------------
@@ -2220,8 +2221,8 @@ input[type='number'] {
 }
 .day-status-banner--partial {
   color: var(--cyan);
-  border-color: rgba(255, 155, 53, 0.35);
-  background: rgba(255, 155, 53, 0.06);
+  border-color: rgba(153, 0, 18, 0.35);
+  background: rgba(153, 0, 18, 0.06);
 }
 .day-status-banner--missed {
   color: var(--accent-soft);
@@ -2347,7 +2348,7 @@ input[type='number'] {
   border: 1px solid transparent;
 }
 .heatmap-cell--off {
-  background: rgba(255, 255, 255, 0.045);
+  background: rgba(24, 19, 19, 0.045);
 }
 .heatmap-cell--done {
   background: linear-gradient(135deg, var(--success), #1bb98a);
@@ -2357,7 +2358,7 @@ input[type='number'] {
   background: rgba(211, 47, 47, 0.5);
 }
 .heatmap-cell--pending {
-  background: rgba(255, 176, 32, 0.55);
+  background: rgba(212, 175, 55, 0.55);
 }
 .heatmap-cell--future {
   background: transparent;
@@ -2386,8 +2387,8 @@ input[type='number'] {
   gap: 8px;
   padding: 10px 14px;
   border-radius: var(--radius-sm);
-  border: 1px solid rgba(255, 155, 53, 0.3);
-  background: rgba(255, 155, 53, 0.06);
+  border: 1px solid rgba(153, 0, 18, 0.3);
+  background: rgba(153, 0, 18, 0.06);
   color: var(--cyan);
   font-size: 13.5px;
   font-weight: 600;
@@ -2405,8 +2406,8 @@ input[type='number'] {
   align-items: center;
   justify-content: center;
   padding: 20px;
-  background: radial-gradient(700px 420px at 50% 40%, rgba(255, 155, 53, 0.16), transparent 70%),
-    rgba(18, 11, 9, 0.82);
+  background: radial-gradient(700px 420px at 50% 40%, rgba(153, 0, 18, 0.16), transparent 70%),
+    rgba(255, 249, 246, 0.82);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   animation: fadeIn 260ms ease both;
@@ -2422,10 +2423,10 @@ input[type='number'] {
   max-width: 460px;
   padding: 46px 34px 36px;
   text-align: center;
-  background: linear-gradient(180deg, rgba(36, 19, 16, 0.92), rgba(18, 11, 9, 0.94));
-  border: 1px solid rgba(255, 155, 53, 0.4);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 249, 246, 0.94));
+  border: 1px solid rgba(153, 0, 18, 0.4);
   border-radius: var(--radius-lg);
-  box-shadow: 0 0 70px rgba(255, 155, 53, 0.18), var(--shadow-pop);
+  box-shadow: 0 0 70px rgba(153, 0, 18, 0.18), var(--shadow-pop);
   overflow: hidden;
   animation: levelupIn 380ms cubic-bezier(0.2, 0.8, 0.3, 1) both;
 }
@@ -2437,16 +2438,16 @@ input[type='number'] {
   background: conic-gradient(
     from 0deg,
     transparent 0deg,
-    rgba(255, 155, 53, 0.08) 20deg,
+    rgba(153, 0, 18, 0.08) 20deg,
     transparent 40deg,
     transparent 80deg,
-    rgba(255, 155, 53, 0.05) 100deg,
+    rgba(153, 0, 18, 0.05) 100deg,
     transparent 120deg,
     transparent 180deg,
-    rgba(255, 155, 53, 0.08) 200deg,
+    rgba(153, 0, 18, 0.08) 200deg,
     transparent 220deg,
     transparent 280deg,
-    rgba(255, 155, 53, 0.05) 300deg,
+    rgba(153, 0, 18, 0.05) 300deg,
     transparent 320deg
   );
   animation: spin 60s linear infinite;

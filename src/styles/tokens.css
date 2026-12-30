@@ -1,36 +1,36 @@
 /* ============================================================
-   Arise X — Volcanic Amber · Design tokens
+   Arise X — Crimson Pearl · Design tokens
    ============================================================ */
 
 :root {
-  /* Palette — Volcanic Black & Dark Espresso surfaces */
-  --bg: #120B09;
-  --bg-2: #1A0F0C;
-  --surface: rgba(36, 19, 16, 0.86);
-  --surface-solid: #241310;
-  --surface-2: rgba(255, 240, 216, 0.045);
+  /* Palette — 60% Pearl White / Pure White, 35% Royal Crimson, 5% Metallic Gold */
+  --bg: #FFF9F6;
+  --bg-2: #FFF3EB;
+  --surface: rgba(255, 255, 255, 0.94);
+  --surface-solid: #FFFFFF;
+  --surface-2: #F3EDEB;
 
-  /* Subtle warm brown borders */
-  --border: #493027;
-  --border-soft: rgba(73, 48, 39, 0.65);
-  --border-strong: rgba(255, 155, 53, 0.65);
+  /* Subtle warm borders */
+  --border: #E8DCD8;
+  --border-soft: rgba(232, 220, 216, 0.8);
+  --border-strong: rgba(153, 0, 18, 0.35);
 
-  /* Volcanic Amber accent family */
-  --accent: #FF9B35;
-  --accent-2: #762509;
-  --accent-soft: #FFB463;
-  /* Secondary accents mapped to warm amber / deep lava (no blue/purple/pink). */
-  --cyan: #FF9B35;
-  --violet: #762509;
-  --violet-soft: #E08245;
-  --pink: #B84A24;
-  --success: #63C285;
-  --warning: #FF9B35;
-  --danger: #D9482B;
+  /* Royal Crimson & Metallic Gold accent family */
+  --accent: #990012;
+  --accent-2: #70000D;
+  --accent-soft: #990012;
+  /* Metallic Gold (subtle 5% luxury accent) & Deep Crimson */
+  --cyan: #D4AF37;
+  --violet: #70000D;
+  --violet-soft: #990012;
+  --pink: #B81D33;
+  --success: #1E7E4E;
+  --warning: #B8860B;
+  --danger: #B91C1C;
 
-  --text: #FFF0D8;
-  --text-dim: #C9A99A;
-  --text-faint: #8F7063;
+  --text: #181313;
+  --text-dim: #716666;
+  --text-faint: #9B8F8F;
 
   /* Shape */
   --radius: 16px;
@@ -48,14 +48,14 @@
   --topbar-h: 64px;
   --content-max: 1180px;
 
-  /* Effects — soft warm shadows, subtle amber glow */
-  --shadow-card: 0 10px 34px rgba(0, 0, 0, 0.55);
-  --shadow-pop: 0 18px 50px rgba(0, 0, 0, 0.7);
-  --glow-red: 0 0 24px rgba(255, 155, 53, 0.28);
-  --glow-cyan: 0 0 20px rgba(255, 155, 53, 0.16);
+  /* Effects — soft warm shadows, refined crimson & gold accents */
+  --shadow-card: 0 4px 20px rgba(24, 19, 19, 0.06), 0 1px 4px rgba(153, 0, 18, 0.04);
+  --shadow-pop: 0 16px 42px rgba(24, 19, 19, 0.14), 0 4px 12px rgba(153, 0, 18, 0.08);
+  --glow-red: 0 6px 20px rgba(153, 0, 18, 0.18);
+  --glow-cyan: 0 4px 14px rgba(212, 175, 55, 0.18);
   --transition: 160ms cubic-bezier(0.2, 0.7, 0.3, 1);
 
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 /* ------------------------------------------------------------
@@ -63,16 +63,16 @@
    ------------------------------------------------------------ */
 
 [data-accent='low'] {
-  --glow-red: 0 0 10px rgba(255, 155, 53, 0.1);
-  --glow-cyan: 0 0 10px rgba(255, 155, 53, 0.06);
-  --border: rgba(73, 48, 39, 0.75);
-  --border-strong: rgba(255, 155, 53, 0.4);
+  --glow-red: 0 3px 10px rgba(153, 0, 18, 0.1);
+  --glow-cyan: 0 2px 8px rgba(212, 175, 55, 0.1);
+  --border: #E8DCD8;
+  --border-strong: rgba(153, 0, 18, 0.25);
 }
 [data-accent='high'] {
-  --glow-red: 0 0 38px rgba(255, 155, 53, 0.48);
-  --glow-cyan: 0 0 32px rgba(255, 155, 53, 0.26);
-  --border: rgba(255, 155, 53, 0.55);
-  --border-strong: rgba(255, 155, 53, 0.9);
+  --glow-red: 0 8px 26px rgba(153, 0, 18, 0.28);
+  --glow-cyan: 0 6px 18px rgba(212, 175, 55, 0.26);
+  --border: rgba(153, 0, 18, 0.25);
+  --border-strong: rgba(153, 0, 18, 0.55);
 }
 
 /* Compact density — tighter paddings and gaps across the UI. */

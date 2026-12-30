@@ -21,9 +21,9 @@ body {
   color: var(--text);
   background: var(--bg);
   background-image:
-    radial-gradient(1100px 600px at 85% -10%, rgba(255, 155, 53, 0.09), transparent 60%),
-    radial-gradient(900px 520px at -10% 30%, rgba(118, 37, 9, 0.14), transparent 55%),
-    radial-gradient(800px 700px at 50% 115%, rgba(118, 37, 9, 0.1), transparent 60%);
+    radial-gradient(1100px 600px at 85% -10%, rgba(153, 0, 18, 0.045), transparent 60%),
+    radial-gradient(900px 520px at -10% 30%, rgba(212, 175, 55, 0.045), transparent 55%),
+    radial-gradient(800px 700px at 50% 115%, rgba(112, 0, 13, 0.035), transparent 60%);
   background-attachment: fixed;
   min-height: 100vh;
   overflow-x: hidden;
@@ -35,8 +35,8 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 155, 53, 0.35);
-  color: #FFF0D8;
+  background: rgba(153, 0, 18, 0.18);
+  color: #181313;
 }
 
 a {
@@ -75,12 +75,12 @@ textarea {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(201, 169, 154, 0.18);
+  background: rgba(113, 102, 102, 0.28);
   border-radius: 8px;
   border: 2px solid var(--bg);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 155, 53, 0.45);
+  background: rgba(153, 0, 18, 0.45);
 }
 
 h1,
@@ -108,8 +108,8 @@ h4 {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+    linear-gradient(rgba(24, 19, 19, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(24, 19, 19, 0.025) 1px, transparent 1px);
   background-size: 52px 52px;
   mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 35%, transparent 78%);
   -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, black 35%, transparent 78%);
@@ -119,7 +119,7 @@ h4 {
   position: absolute;
   border-radius: 50%;
   filter: blur(90px);
-  opacity: 0.16;
+  opacity: 0.07;
 }
 .bg-fx-glow--red {
   width: 480px;
@@ -187,7 +187,7 @@ h4 {
   font-size: 26px;
   font-weight: 800;
   letter-spacing: 0.18em;
-  background: linear-gradient(120deg, #FFF0D8 30%, var(--accent) 70%, var(--accent-soft));
+  background: linear-gradient(120deg, #181313 25%, #990012 75%, #D4AF37);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -210,10 +210,10 @@ h4 {
 @keyframes bootPulse {
   0%,
   100% {
-    box-shadow: 0 0 18px rgba(255, 155, 53, 0.45);
+    box-shadow: 0 4px 18px rgba(153, 0, 18, 0.22);
   }
   50% {
-    box-shadow: 0 0 32px rgba(255, 155, 53, 0.75);
+    box-shadow: 0 6px 28px rgba(153, 0, 18, 0.38);
   }
 }
 

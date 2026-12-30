@@ -8,7 +8,7 @@
  *    CACHE version below to invalidate everything on the next deploy.
  */
 
-const CACHE = 'arise-x-v4';
+const CACHE = 'arise-x-v5';
 const SHELL = [
   '/',
   '/index.html',
