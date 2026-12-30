@@ -41,12 +41,12 @@ export const HABIT_ICONS: Record<string, LucideIcon> = {
 
 export const HABIT_ICON_KEYS = Object.keys(HABIT_ICONS);
 
-export const HABIT_COLORS = ['#990012', '#70000D', '#B81D33', '#D4AF37', '#8C1D2C', '#716666'];
+export const HABIT_COLORS = ['#A50018', '#D9AD58', '#E04B5E', '#7A0012', '#C42B42', '#D8BFB4'];
 
 export function habitIcon(key: string): LucideIcon {
   return HABIT_ICONS[key] ?? Sparkles;
 }
 
 export function habitColor(color: string): string {
-  return HABIT_COLORS.includes(color) ? color : '#990012';
+  return HABIT_COLORS.includes(color) ? color : '#A50018';
 }
