@@ -4,15 +4,15 @@
 
 :root {
   /* Palette — 60% Pearl White / Pure White, 35% Royal Crimson, 5% Metallic Gold */
-  --bg: #FFF9F6;
+  --bg: #F6ECE6;
   --bg-2: #FFF3EB;
-  --surface: rgba(255, 255, 255, 0.94);
+  --surface: rgba(255, 255, 255, 0.96);
   --surface-solid: #FFFFFF;
   --surface-2: #F3EDEB;
 
   /* Subtle warm borders */
-  --border: #E8DCD8;
-  --border-soft: rgba(232, 220, 216, 0.8);
+  --border: #E2D2CB;
+  --border-soft: rgba(226, 210, 203, 0.9);
   --border-strong: rgba(153, 0, 18, 0.35);
 
   /* Royal Crimson & Metallic Gold accent family */

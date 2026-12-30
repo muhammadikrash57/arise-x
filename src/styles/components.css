@@ -321,6 +321,23 @@
   align-items: stretch;
   justify-content: center;
   gap: 10px;
+  background: linear-gradient(135deg, #A30014 0%, #70000D 60%, #4E0009 100%);
+  border-color: rgba(212, 175, 55, 0.45);
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(112, 0, 13, 0.24);
+}
+.stat-card--level .stat-label,
+.stat-card--level .stat-sub {
+  color: rgba(255, 243, 235, 0.85);
+}
+.stat-card--level .stat-value {
+  color: #FFFFFF;
+}
+.stat-card--level .progress-track {
+  background: rgba(255, 255, 255, 0.2);
+}
+.stat-card--level .progress-fill {
+  background: linear-gradient(90deg, #D4AF37, #F3D97D);
 }
 .stat-level-head {
   display: flex;
